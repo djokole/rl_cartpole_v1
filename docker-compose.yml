@@ -1,0 +1,9 @@
+services:
+  cartpole:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command: python train.py
